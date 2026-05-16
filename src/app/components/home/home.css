@@ -1,0 +1,149 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.home-container{
+  background:#f4f7fb;
+}
+
+/* HERO */
+
+.hero{
+  height:100vh;
+  background-image:
+  linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1400&auto=format&fit=crop');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  position:relative;
+  color:white;
+  text-align:center;
+}
+
+.hero-content{
+  z-index:2;
+  max-width:700px;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:70px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:22px;
+  line-height:1.6;
+  margin-bottom:30px;
+}
+
+.book-btn{
+  background:#ff6b35;
+  color:white;
+  border:none;
+  padding:15px 40px;
+  border-radius:10px;
+  font-size:20px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.book-btn:hover{
+  background:#ff3d00;
+  transform:scale(1.05);
+}
+
+/* MOVIES */
+
+.movies-section{
+  padding:70px 8%;
+}
+
+.section-title{
+  text-align:center;
+  font-size:42px;
+  margin-bottom:50px;
+  color:#1e293b;
+}
+
+.movie-cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.movie-card{
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.movie-card:hover{
+  transform:translateY(-10px);
+}
+
+.movie-card img{
+  width:100%;
+  height:350px;
+  object-fit:cover;
+}
+
+.movie-info{
+  padding:20px;
+}
+
+.movie-info h3{
+  font-size:24px;
+  margin-bottom:10px;
+  color:#111827;
+}
+
+.movie-info p{
+  color:#6b7280;
+}
+
+/* SEATS */
+
+.seat-section{
+  padding:80px 5%;
+  background:white;
+}
+
+.seat-section h2{
+  text-align:center;
+  font-size:50px;
+  margin-bottom:40px;
+  color:#1e293b;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:45px;
+  }
+
+  .hero p{
+    font-size:18px;
+  }
+
+  .seat-section h2{
+    font-size:35px;
+  }
+
+}

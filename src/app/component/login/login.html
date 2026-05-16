@@ -1,0 +1,109 @@
+<!-- LOGIN PAGE -->
+
+<div *ngIf="!isLoggedIn" class="login-page">
+
+  <div class="login-card">
+
+    <!-- LOGIN FORM -->
+
+    <div *ngIf="!showSignup">
+
+      <h1>Cine Reserve</h1>
+
+      <p class="subtitle">
+        Login to continue booking tickets
+      </p>
+
+      <div class="input-box">
+
+        <label>Email</label>
+
+        <input
+          type="email"
+          [(ngModel)]="email"
+          placeholder="Enter email"
+        />
+
+      </div>
+
+      <div class="input-box">
+
+        <label>Password</label>
+
+        <input
+          type="password"
+          [(ngModel)]="password"
+          placeholder="Enter password"
+        />
+
+      </div>
+
+      <button (click)="login()">
+        Login
+      </button>
+
+      <p class="switch-text">
+        Don't have an account?
+
+        <span (click)="showSignup = true">
+          Signup
+        </span>
+      </p>
+
+    </div>
+
+    <!-- SIGNUP FORM -->
+
+    <div *ngIf="showSignup">
+
+      <h1>Create Account</h1>
+
+      <p class="subtitle">
+        Signup to book movie tickets
+      </p>
+
+      <div class="input-box">
+
+        <label>Email</label>
+
+        <input
+          type="email"
+          [(ngModel)]="signupEmail"
+          placeholder="Enter email"
+        />
+
+      </div>
+
+      <div class="input-box">
+
+        <label>Password</label>
+
+        <input
+          type="password"
+          [(ngModel)]="signupPassword"
+          placeholder="Create password"
+        />
+
+      </div>
+
+      <button (click)="signup()">
+        Signup
+      </button>
+
+      <p class="switch-text">
+        Already have an account?
+
+        <span (click)="showSignup = false">
+          Login
+        </span>
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- HOME PAGE -->
+
+<app-home *ngIf="isLoggedIn"></app-home>

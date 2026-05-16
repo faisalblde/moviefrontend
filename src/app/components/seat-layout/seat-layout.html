@@ -1,0 +1,71 @@
+<div class="seat-page">
+
+  <div class="screen-box">
+    <div class="screen">SCREEN</div>
+  </div>
+
+  <!-- LEGEND -->
+
+  <div class="legend">
+
+    <div class="legend-item">
+      <div class="seat-demo available"></div>
+      <span>Available</span>
+    </div>
+
+    <div class="legend-item">
+      <div class="seat-demo selected"></div>
+      <span>Selected</span>
+    </div>
+
+    <div class="legend-item">
+      <div class="seat-demo booked"></div>
+      <span>Booked</span>
+    </div>
+
+  </div>
+
+  <!-- SEATS -->
+
+  <div class="seat-container">
+
+    <div class="seat-row" *ngFor="let row of groupedSeats">
+
+      <button
+        *ngFor="let seat of row"
+        class="seat"
+        [ngClass]="{
+          'selected-seat': seat.selected,
+          'booked-seat': seat.booked
+        }"
+        (click)="toggleSeat(seat)"
+      >
+        {{ seat.number }}
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- SUMMARY -->
+
+  <div class="summary-card">
+
+    <h2>Booking Summary</h2>
+
+    <p>
+      <strong>Selected Seats:</strong>
+      {{ selectedSeatNumbers.length ? selectedSeatNumbers.join(', ') : 'None' }}
+    </p>
+
+    <p class="amount">
+      Total Amount: ₹ {{ totalAmount }}
+    </p>
+
+    <button class="confirm-btn" (click)="confirmBooking()">
+      Confirm Booking
+    </button>
+
+  </div>
+
+</div>

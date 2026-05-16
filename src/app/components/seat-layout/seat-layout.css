@@ -1,0 +1,161 @@
+.seat-page{
+  padding:40px 20px;
+  text-align:center;
+}
+
+/* SCREEN */
+
+.screen-box{
+  margin-bottom:30px;
+}
+
+.screen{
+  width:60%;
+  margin:auto;
+  background:linear-gradient(to right,#94a3b8,#cbd5e1);
+  padding:14px;
+  border-radius:12px;
+  color:white;
+  font-weight:bold;
+  letter-spacing:2px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* LEGEND */
+
+.legend{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  margin-bottom:35px;
+  flex-wrap:wrap;
+}
+
+.legend-item{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:600;
+}
+
+.seat-demo{
+  width:25px;
+  height:25px;
+  border-radius:8px;
+}
+
+.available{
+  background:#22c55e;
+}
+
+.selected{
+  background:#f59e0b;
+}
+
+.booked{
+  background:#ef4444;
+}
+
+/* SEATS */
+
+.seat-container{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  align-items:center;
+  margin-bottom:40px;
+}
+
+.seat-row{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.seat{
+  width:50px;
+  height:50px;
+  border:none;
+  border-radius:10px;
+  background:#22c55e;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.seat:hover{
+  transform:scale(1.08);
+}
+
+.selected-seat{
+  background:#f59e0b !important;
+}
+
+.booked-seat{
+  background:#ef4444 !important;
+  cursor:not-allowed;
+}
+
+/* SUMMARY */
+
+.summary-card{
+  width:350px;
+  max-width:95%;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.summary-card h2{
+  margin-bottom:20px;
+  color:#1e293b;
+}
+
+.summary-card p{
+  margin:15px 0;
+  font-size:18px;
+}
+
+.amount{
+  font-size:28px !important;
+  font-weight:bold;
+  color:#ff6b35;
+}
+
+.confirm-btn{
+  margin-top:20px;
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:#ff6b35;
+  color:white;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.confirm-btn:hover{
+  background:#ff3d00;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .screen{
+    width:90%;
+  }
+
+  .seat{
+    width:40px;
+    height:40px;
+    font-size:12px;
+  }
+
+}
